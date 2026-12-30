@@ -23,5 +23,5 @@
     "prechecks": "node scripts/prod-prechecks.js",
     "deploy": "node scripts/deploy.js"
   },
-  "license": "PolyForm-Noncommercial-1.0.0"
+  "license": "LicenseRef-MITNC-1.0"
 }

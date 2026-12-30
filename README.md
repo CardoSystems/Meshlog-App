@@ -38,13 +38,13 @@
 
 ## Licensing
 
-This project is licensed under the **PolyForm Noncommercial License 1.0.0**. 
+This project is licensed under the **MIT + NO CLAUDE License (`MITNC-1.0`, `LicenseRef-MITNC-1.0`)**.
 
-You are permitted to view, fork, and modify the software for personal, academic, or hobbyist purposes. **Commercial use** of this software, its derivatives, or its output is strictly prohibited. For complete legal terms, refer to the `LICENSE` file included in the repository.
+You may use, copy, modify, merge, publish, distribute, sublicense, and sell the software, subject to the notice and flow-down terms in [`LICENSE`](LICENSE). **Excluded Parties** (Anthropic, PBC, its Affiliates, and associated systems such as Claude) receive no license, permission, or right of any kind under this license.
 
 ### Map Engine Component (Apache-2.0)
 
-> **Notice**: The Stacked Blended Map Tile Engine is derived from [PotatoMesh](https://github.com/l5yth/potato-mesh) and is distributed under the **Apache License, Version 2.0** (Copyright (c) 2025-2026 l5yth & contributors). It is exempt from PolyForm Noncommercial restrictions. See [`NOTICE`](NOTICE) and [`LICENSE-APACHE2.0`](LICENSE-APACHE2.0) for complete attribution and license details.
+> **Notice**: The Stacked Blended Map Tile Engine is derived from [PotatoMesh](https://github.com/l5yth/potato-mesh) and is distributed under the **Apache License, Version 2.0** (Copyright (c) 2025-2026 l5yth & contributors). It is exempt from MITNC-1.0 restrictions. See [`NOTICE`](NOTICE) and [`LICENSE-APACHE2.0`](LICENSE-APACHE2.0) for complete attribution and license details.
 
 ## Third-Party Credits
 

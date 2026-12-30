@@ -2,7 +2,7 @@
 Created on Fri May 29 15:26:44 2026
 
 @author: CardoSystems 'aka' NXDOMAIN
-Required Notice: Copyright (c) 2026 CardoSystems 
+Copyright (c) 2026 CardoSystems
 */
 
 self.onmessage = async function(e) {

@@ -1,9 +1,9 @@
 /*
 Copyright (c) 2026 CardoSystems
 
-# PolyForm Noncommercial License 1.0.0
-
-<https://polyformproject.org/licenses/noncommercial/1.0.0>
+MIT + NO CLAUDE License (MITNC-1.0)
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
+See LICENSE for full terms (excludes Anthropic, PBC and Affiliates).
 
 Third-Party Notice:
 The Stacked Blended Map Tile Engine is derived from PotatoMesh (https://github.com/l5yth/potato-mesh)

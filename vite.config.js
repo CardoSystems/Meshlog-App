@@ -1,5 +1,5 @@
 /*
-Required Notice: Copyright (c) 2026 CardoSystems
+Copyright (c) 2026 CardoSystems
 */
 import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
